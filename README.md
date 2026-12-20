@@ -107,11 +107,11 @@ One of the important aspects of this project is the use of advanced Power BI fea
 
 ### Overview Dashboard
 
-![Overview Dashboard](./Dashboard%20screenshots.png)
+![Overview Dashboard](./Dashboard_overview_screenshots.png)
 
 ### Detailed Analysis Dashboard
 
-![Overview Dashboard](./Dashboard%20screenshots.png)
+![Detailed Analysis Dashboard](./Dashboard_detailed_analysis_screenshots.png)
 
 ## 🎥 Dashboard Demonstration
 
