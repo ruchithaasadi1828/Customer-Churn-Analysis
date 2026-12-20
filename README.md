@@ -107,11 +107,11 @@ One of the important aspects of this project is the use of advanced Power BI fea
 
 ### Overview Dashboard
 
-![Customer Churn Overview Dashboard](Dashboard screenshots.png)
+![Overview Dashboard](./Dashboard%20screenshots.png)
 
 ### Detailed Analysis Dashboard
 
-![Customer Churn Detailed Analysis Dashboard](Dashboard_Detailed_Analysis.png)
+![Overview Dashboard](./Dashboard%20screenshots.png)
 
 ## 🎥 Dashboard Demonstration
 
