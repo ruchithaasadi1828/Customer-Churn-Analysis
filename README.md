@@ -117,7 +117,7 @@ One of the important aspects of this project is the use of advanced Power BI fea
 
 Watch the interactive dashboard demonstration, including bookmark navigation and slicer interactions:
 
-**[Watch Customer Churn Dashboard Recording – Google Drive](PASTE_YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE)**
+**[Watch Customer Churn Dashboard Recording – Google Drive](https://drive.google.com/file/d/1L9L5lgIPM3EjJUGU2ZZmzNHy7anUdFFb/view?usp=drivesdk)**
 
 ## 📁 Project Files
 
